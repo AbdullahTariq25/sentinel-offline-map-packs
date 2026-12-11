@@ -1,0 +1,19 @@
+{
+  "name": "Toronto",
+  "lat": 43.6532,
+  "lon": -79.3832,
+  "tiles": [
+    "4578-5978.pbf",
+    "4579-5978.pbf",
+    "4580-5978.pbf",
+    "4578-5979.pbf",
+    "4579-5979.pbf",
+    "4580-5979.pbf",
+    "4578-5980.pbf",
+    "4579-5980.pbf",
+    "4580-5980.pbf"
+  ],
+  "source": "https://tiles.openfreemap.org/planet/20261122_124456_pt/{z}/{x}/{y}.pbf",
+  "attribution": "OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Buenos Aires",
+  "lat": -34.6037,
+  "lon": -58.3816,
+  "tiles": [
+    "5533-9871.pbf",
+    "5534-9871.pbf",
+    "5535-9871.pbf",
+    "5533-9872.pbf",
+    "5534-9872.pbf",
+    "5535-9872.pbf",
+    "5533-9873.pbf",
+    "5534-9873.pbf",
+    "5535-9873.pbf"
+  ],
+  "source": "https://tiles.openfreemap.org/planet/20261122_124456_pt/{z}/{x}/{y}.pbf",
+  "attribution": "OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright"
+}

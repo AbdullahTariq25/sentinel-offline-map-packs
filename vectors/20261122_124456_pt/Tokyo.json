@@ -1,0 +1,19 @@
+{
+  "name": "Tokyo",
+  "lat": 35.6812,
+  "lon": 139.7671,
+  "tiles": [
+    "14551-6450.pbf",
+    "14552-6450.pbf",
+    "14553-6450.pbf",
+    "14551-6451.pbf",
+    "14552-6451.pbf",
+    "14553-6451.pbf",
+    "14551-6452.pbf",
+    "14552-6452.pbf",
+    "14553-6452.pbf"
+  ],
+  "source": "https://tiles.openfreemap.org/planet/20261122_124456_pt/{z}/{x}/{y}.pbf",
+  "attribution": "OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright"
+}

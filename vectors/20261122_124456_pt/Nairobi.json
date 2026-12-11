@@ -1,0 +1,19 @@
+{
+  "name": "Nairobi",
+  "lat": -1.2864,
+  "lon": 36.8172,
+  "tiles": [
+    "9866-8249.pbf",
+    "9867-8249.pbf",
+    "9868-8249.pbf",
+    "9866-8250.pbf",
+    "9867-8250.pbf",
+    "9868-8250.pbf",
+    "9866-8251.pbf",
+    "9867-8251.pbf",
+    "9868-8251.pbf"
+  ],
+  "source": "https://tiles.openfreemap.org/planet/20261122_124456_pt/{z}/{x}/{y}.pbf",
+  "attribution": "OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright"
+}

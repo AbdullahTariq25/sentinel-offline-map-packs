@@ -1,0 +1,19 @@
+{
+  "name": "Sydney",
+  "lat": -33.8688,
+  "lon": 151.2093,
+  "tiles": [
+    "15072-9830.pbf",
+    "15073-9830.pbf",
+    "15074-9830.pbf",
+    "15072-9831.pbf",
+    "15073-9831.pbf",
+    "15074-9831.pbf",
+    "15072-9832.pbf",
+    "15073-9832.pbf",
+    "15074-9832.pbf"
+  ],
+  "source": "https://tiles.openfreemap.org/planet/20261122_124456_pt/{z}/{x}/{y}.pbf",
+  "attribution": "OpenFreeMap · © OpenMapTiles · © OpenStreetMap contributors, ODbL 1.0",
+  "license": "https://www.openstreetmap.org/copyright"
+}
