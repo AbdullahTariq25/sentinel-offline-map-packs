@@ -1,0 +1,9 @@
+Sentinel offline walking graph samples
+
+© OpenStreetMap contributors. These five derived databases are distributed under the Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Download the SQLite files directly. walking.json records exact bytes, SHA-256, sample endpoints, source links, node totals and extract dates. The Geofabrik national extracts for Andorra, Monaco, Luxembourg and Liechtenstein were dated 2026-12-13. The Lahore regional source is the earlier lahore-roads.osm.pbf subset documented in README.txt. No new field survey was performed.
+
+The graph selects mapped footways, pedestrian ways and a subset of roads with explicit pedestrian access. Steps, bridges, tunnels, conditional access and many barriers are excluded. It retains OSM node references and selected way names. Connectivity is incomplete even within cities. Administrative extract extents may include adjoining areas. No routing restrictions beyond the profile, opening times, accessibility, real-time conditions or emergency suitability are guaranteed. Sample endpoints are software test inputs only.

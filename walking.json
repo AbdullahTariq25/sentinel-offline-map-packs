@@ -1,0 +1,97 @@
+[
+  {
+    "id": "ad",
+    "name": "Andorra",
+    "date": "2026-12-13T21:20:59Z",
+    "source": "https://download.geofabrik.de/europe/andorra.html",
+    "nodes": 14450,
+    "bytes": 2187264,
+    "sha256": "6c8ff4c28a41022b9800a1e39971578f0f7fce8669613abdef09efc08aed3195",
+    "sample": [
+      [
+        42.5073314,
+        1.5318138
+      ],
+      [
+        42.5055626,
+        1.5281876
+      ]
+    ]
+  },
+  {
+    "id": "li",
+    "name": "Liechtenstein",
+    "date": "2026-12-13T21:20:59Z",
+    "source": "https://download.geofabrik.de/europe/liechtenstein.html",
+    "nodes": 27357,
+    "bytes": 4014080,
+    "sha256": "53b606abde8840261cfd1b683eeb1809ee0da075c258ea28c8fa5a1a08dd2dd9",
+    "sample": [
+      [
+        47.1705185,
+        9.5203744
+      ],
+      [
+        47.1674685,
+        9.5155562
+      ]
+    ]
+  },
+  {
+    "id": "lu",
+    "name": "Luxembourg",
+    "date": "2026-12-13T21:20:59Z",
+    "source": "https://download.geofabrik.de/europe/luxembourg.html",
+    "nodes": 196629,
+    "bytes": 27860992,
+    "sha256": "d40d63500bafb5698600bb9dd41d4bba2906eddf8d522f7bb075be1e651a25d9",
+    "sample": [
+      [
+        49.6089479,
+        6.1171352
+      ],
+      [
+        49.6102498,
+        6.1154669
+      ]
+    ]
+  },
+  {
+    "id": "mc",
+    "name": "Monaco",
+    "date": "2026-12-13T21:20:59Z",
+    "source": "https://download.geofabrik.de/europe/monaco.html",
+    "nodes": 6817,
+    "bytes": 1003520,
+    "sha256": "038b258782e06f19ffa9d2187f7eb689d743c20077837d458e446a017fd37e65",
+    "sample": [
+      [
+        43.7372395,
+        7.423497
+      ],
+      [
+        43.7361234,
+        7.4213632
+      ]
+    ]
+  },
+  {
+    "id": "pk-lahore",
+    "name": "Lahore \u00b7 regional subset",
+    "date": "2026-12-01",
+    "source": "https://download.geofabrik.de/asia/pakistan/pakistan-261201.osm.pbf",
+    "nodes": 15329,
+    "bytes": 2330624,
+    "sha256": "7159c226a640a72f595af5fd9623517b064869037bf0e777a41f2e370f7d861f",
+    "sample": [
+      [
+        31.5927869,
+        74.3098187
+      ],
+      [
+        31.5934589,
+        74.3104287
+      ]
+    ]
+  }
+]
